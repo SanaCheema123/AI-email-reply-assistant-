@@ -1,0 +1,16 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  background: #F2F9EC;
+  color: #1E2D0E;
+  min-height: 100vh;
+}
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #EAF5D8; }
+::-webkit-scrollbar-thumb { background: #A8D96B; border-radius: 4px; }
+textarea { font-family: inherit; transition: border-color 0.15s, box-shadow 0.15s; }
+textarea:focus { outline: none; border-color: #6DB82E !important; box-shadow: 0 0 0 3px rgba(109,184,46,0.15) !important; }
+button { font-family: inherit; }
+@keyframes spin    { to { transform: rotate(360deg); } }
+@keyframes fadeUp  { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+@keyframes pulse   { 0%,100%{opacity:1} 50%{opacity:0.4} }
